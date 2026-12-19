@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 CandyOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/candy_features_title">
+
+    <PreferenceCategory
+        android:title="@string/candy_category_status_bar">
+
+        <Preference
+            android:key="dynamic_island_screen"
+            android:title="@string/dynamic_island_title"
+            android:summary="@string/dynamic_island_summary"
+            android:fragment="co.aospa.settings.features.DynamicIslandSettings" />
+
+        <SwitchPreferenceCompat
+            android:key="status_bar_network_speed"
+            android:title="@string/status_bar_network_speed_title"
+            android:summary="@string/status_bar_network_speed_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="status_bar_brightness_control"
+            android:title="@string/status_bar_brightness_control_title"
+            android:summary="@string/status_bar_brightness_control_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="qs_show_data_usage_tile"
+            android:title="@string/qs_show_data_usage_tile_title"
+            android:summary="@string/qs_show_data_usage_tile_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/candy_category_notifications">
+
+        <ListPreference
+            android:key="heads_up_timeout"
+            android:title="@string/heads_up_timeout_title"
+            android:entries="@array/heads_up_timeout_entries"
+            android:entryValues="@array/heads_up_timeout_values"
+            android:defaultValue="5000"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notification_sound_vib_screen_on"
+            android:title="@string/notification_sound_vib_screen_on_title"
+            android:summary="@string/notification_sound_vib_screen_on_summary"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="screenshot_shutter_sound"
+            android:title="@string/screenshot_shutter_sound_title"
+            android:summary="@string/screenshot_shutter_sound_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/candy_category_lockscreen">
+
+        <SwitchPreferenceCompat
+            android:key="double_tap_to_sleep"
+            android:title="@string/double_tap_to_sleep_title"
+            android:summary="@string/double_tap_to_sleep_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="lockscreen_pin_scramble_layout"
+            android:title="@string/lockscreen_pin_scramble_title"
+            android:summary="@string/lockscreen_pin_scramble_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="lockscreen_show_carrier"
+            android:title="@string/lockscreen_show_carrier_title"
+            android:summary="@string/lockscreen_show_carrier_summary"
+            android:defaultValue="true" />
+
+        <EditTextPreference
+            android:key="lockscreen_show_custom_carrier_text"
+            android:title="@string/lockscreen_custom_carrier_title"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_ripple_effect"
+            android:title="@string/unlock_ripple_effect_title"
+            android:summary="@string/unlock_ripple_effect_summary"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="volume_rocker_wake"
+            android:title="@string/volume_rocker_wake_title"
+            android:summary="@string/volume_rocker_wake_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

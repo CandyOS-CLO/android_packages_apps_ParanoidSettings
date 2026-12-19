@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 CandyOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="candy_features_title">Toffee features</string>
+    <string name="candy_features_summary">Dynamic island, status bar, notifications, lockscreen</string>
+    <string name="candy_category_status_bar">Status bar &amp; Quick Settings</string>
+    <string name="candy_category_notifications">Notifications &amp; sound</string>
+    <string name="candy_category_lockscreen">Lockscreen &amp; gestures</string>
+
+    <string name="dynamic_island_title">Dynamic island</string>
+    <string name="dynamic_island_summary">Show live activities and events around the camera cutout</string>
+    <string name="dynamic_island_enable_title">Enable dynamic island</string>
+    <string name="dynamic_island_enable_summary">Off by default; runs with blur matching your blur slider</string>
+    <string name="dynamic_island_category_events">Events</string>
+    <string name="dynamic_island_category_behavior">Behavior</string>
+    <string name="dynamic_island_media_title">Media controls</string>
+    <string name="dynamic_island_calls_title">Calls</string>
+    <string name="dynamic_island_notifications_title">Notifications</string>
+    <string name="dynamic_island_battery_title">Battery &amp; charging</string>
+    <string name="dynamic_island_bluetooth_title">Bluetooth devices</string>
+    <string name="dynamic_island_alarms_title">Alarms</string>
+    <string name="dynamic_island_timer_title">Timer</string>
+    <string name="dynamic_island_stopwatch_title">Stopwatch</string>
+    <string name="dynamic_island_flashlight_title">Flashlight</string>
+    <string name="dynamic_island_screen_recording_title">Screen recording</string>
+    <string name="dynamic_island_ringer_title">Ringer mode</string>
+    <string name="dynamic_island_hotspot_title">Hotspot</string>
+    <string name="dynamic_island_vpn_title">VPN</string>
+    <string name="dynamic_island_unlock_title">Unlock</string>
+    <string name="dynamic_island_clipboard_title">Clipboard</string>
+    <string name="dynamic_island_live_scores_title">Live scores</string>
+    <string name="dynamic_island_lyrics_title">Media lyrics</string>
+    <string name="dynamic_island_lockscreen_title">Show on lockscreen</string>
+    <string name="dynamic_island_covered_dot_title">Dot for covered status icons</string>
+    <string name="dynamic_island_disable_landscape_title">Hide in landscape</string>
+
+    <string name="status_bar_network_speed_title">Network speed</string>
+    <string name="status_bar_network_speed_summary">Show current transfer rate in the status bar</string>
+    <string name="status_bar_brightness_control_title">Brightness slide</string>
+    <string name="status_bar_brightness_control_summary">Slide across the status bar to adjust brightness</string>
+    <string name="qs_show_data_usage_tile_title">Data usage in tiles</string>
+    <string name="qs_show_data_usage_tile_summary">Show daily data usage in mobile and Wi-Fi tiles</string>
+
+    <string name="heads_up_timeout_title">Heads-up timeout</string>
+    <string name="notification_sound_vib_screen_on_title">Notification sound with screen on</string>
+    <string name="notification_sound_vib_screen_on_summary">Play sound and vibrate when the screen is already on</string>
+    <string name="screenshot_shutter_sound_title">Screenshot shutter sound</string>
+    <string name="screenshot_shutter_sound_summary">Play sound when taking a screenshot</string>
+
+    <string name="double_tap_to_sleep_title">Double-tap status bar to sleep</string>
+    <string name="double_tap_to_sleep_summary">Double-tap an empty spot on the status bar to turn off the screen</string>
+    <string name="lockscreen_pin_scramble_title">Scramble PIN layout</string>
+    <string name="lockscreen_pin_scramble_summary">Randomize the keypad order when unlocking with a PIN</string>
+    <string name="lockscreen_show_carrier_title">Show carrier name on lockscreen</string>
+    <string name="lockscreen_show_carrier_summary">Display the mobile carrier label in the lockscreen status bar</string>
+    <string name="lockscreen_custom_carrier_title">Custom carrier text</string>
+    <string name="unlock_ripple_effect_title">Unlock ripple effect</string>
+    <string name="unlock_ripple_effect_summary">Show the ripple animation when unlocking</string>
+    <string name="volume_rocker_wake_title">Volume rocker wake</string>
+    <string name="volume_rocker_wake_summary">Press a volume button to wake the screen</string>
+</resources>

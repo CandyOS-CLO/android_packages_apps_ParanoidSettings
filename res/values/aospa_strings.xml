@@ -6,7 +6,7 @@
 <resources>
 
     <!-- Paranoid Android version -->
-    <string name="aospa_version">Paranoid Android version</string>
+    <string name="aospa_version">CandyOS version</string>
 
     <!-- Adaptive playback -->
     <string name="adaptive_playback_screen_title">Smart Pause</string>

@@ -228,4 +228,9 @@
     <string name="qs_tile_style_square">Square</string>
     <string name="qs_tile_style_soft">Soft</string>
 
+    <!-- Blur strength -->
+    <string name="blur_strength_title">Blur strength</string>
+    <string name="blur_strength_low">Light</string>
+    <string name="blur_strength_high">Strong</string>
+
 </resources>

@@ -124,4 +124,18 @@
         <item>es-US</item>
     </array>
 
+    <!-- Quick Settings tile style -->
+    <string-array name="qs_tile_style_entries" translatable="false">
+        <item>@string/qs_tile_style_default</item>
+        <item>@string/qs_tile_style_round</item>
+        <item>@string/qs_tile_style_square</item>
+        <item>@string/qs_tile_style_soft</item>
+    </string-array>
+
+    <string-array name="qs_tile_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
 </resources>

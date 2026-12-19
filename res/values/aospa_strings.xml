@@ -221,4 +221,11 @@
     <string name="wifi_tether_connected_device_unknown_name">Unknown device</string>
     <string name="wifi_tether_connected_device_summary" translatable="false">%1$s \u2022 %2$s</string>
 
+    <!-- Quick Settings tile style -->
+    <string name="qs_tile_style_title">Quick Settings tile style</string>
+    <string name="qs_tile_style_default">Default</string>
+    <string name="qs_tile_style_round">Round</string>
+    <string name="qs_tile_style_square">Square</string>
+    <string name="qs_tile_style_soft">Soft</string>
+
 </resources>
